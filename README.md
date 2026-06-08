@@ -62,7 +62,7 @@ Requests library
 Open-Meteo API
 Modular programming design
 📦 Installation & Usage
-git clone https://github.com/yourusername/eventcast.git
+git clone https://github.com/bizwithAR/eventcast.git
 cd eventcast
 python main.py
 💡 Example Output
@@ -87,9 +87,3 @@ Modular program design
 Rule-based decision systems
 Error handling and validation
 Building real-world CLI applications
-🚀 Future Improvements
-Add 5-day forecast analysis
-GUI or web version (Flask)
-Save user history
-Compare multiple cities
-ML-based prediction upgrade
